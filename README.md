@@ -5,7 +5,7 @@
 💻 Tenho interesse em **Tecnologia da Informação, Suporte Técnico, Infraestrutura, Desenvolvimento de Software e Segurança da Informação**.
 
 ### 🛠️ Conhecimentos
-- **Linguagens:**  <img align="center" alt="Python" height="40" width="40" src="https://jsdelivr.net" /> e .
+- **Linguagens:**  <https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg>.
 - **Banco de Dados:** SQL.
 - **Sistemas Operacionais:** Windows e Linux (Ubuntu Server).
 - **Infraestrutura:** Fundamentos de Redes de Computadores e Administração de Servidores.
