@@ -5,7 +5,7 @@
 💻 Tenho interesse em **Tecnologia da Informação, Suporte Técnico, Infraestrutura, Desenvolvimento de Software e Segurança da Informação**.
 
 ### 🛠️ Conhecimentos
-- **Linguagens:**  ![python](https://www.readmecodegen.com/api/social-icon?name=python&size=24&reverseBackground=true&textAlignment=horizontal&textColor=%23ffffff)
+- **Linguagens:**  ![python](https://www.readmecodegen.com/api/social-icon?name=python&size=24&reverseBackground=true&textAlignment=horizontal&textColor=%23ffffff) Python
 - **Banco de Dados:** SQL.
 - **Sistemas Operacionais:** Windows e Linux (Ubuntu Server).
 - **Infraestrutura:** Fundamentos de Redes de Computadores e Administração de Servidores.
