@@ -1,18 +1,19 @@
-### Olá! 👋
+# Olá! Eu sou Silker Carvalho 👋
 
-Eu sou o **Silker Carvalho**, estudante de Análise e Desenvolvimento de Sistemas (ADS) na UNIP Paulista, em São Paulo - SP.
+🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS) – UNIP Paulista**.
 
-Atualmente trabalho como Operador de Atendimento II no Fleury, onde faço atendimento bilíngue (português/inglês) e ajudo a resolver dificuldades operacionais em sistemas internos. Além disso, estou me aprofundando em infraestrutura, redes, nuvem e programação em busca de uma oportunidade de **estágio em TI** (Suporte Técnico, Infraestrutura ou Desenvolvimento).
+💻 Tenho interesse em **Tecnologia da Informação, Suporte Técnico, Infraestrutura, Desenvolvimento de Software e Segurança da Informação**.
 
-Minhas principais tecnologias e ferramentas são **Python**, **C**, **SQL**, **Windows**, **Linux** (Ubuntu Server), **Excel** e **Word**. Também tenho certificações nas áreas de redes, **AWS**, **Google Cloud** e cibersegurança.
+### 🛠️ Conhecimentos
+- **Linguagens:** Python e C.
+- **Banco de Dados:** SQL.
+- **Sistemas Operacionais:** Windows e Linux (Ubuntu Server).
+- **Infraestrutura:** Fundamentos de Redes de Computadores e Administração de Servidores.
+- **Ferramentas:** Microsoft Excel e Word.
 
-Se quiser conversar sobre tecnologia, projetos ou oportunidades de estágio, pode me encontrar por aqui:
+### 🌐 Outros conhecimentos
+- Inglês para comunicação, documentação e conteúdos técnicos.
+- Experiência profissional com atendimento bilíngue e sistemas corporativos.
 
-- **E-mail:** silkercarvalho25@gmail.com
-- **Telefone / WhatsApp:** (11) 91731-2985
-
-**Fatos rápidos:**
-- Inglês avançado (leitura, escrita e conversação)
-- Foco atual: Redes, Banco de Dados e Desenvolvimento Back-end
-- Formação prevista em ADS para 2028
-- **Certificações em destaque:** AWS, Google Cloud (SENAI), SQL, Python e Cibersegurança
+### 🎯 Objetivo
+Busco desenvolver minhas habilidades técnicas, adquirir experiência prática e crescer profissionalmente na área de Tecnologia da Informação.
