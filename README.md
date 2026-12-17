@@ -6,7 +6,7 @@
 
 ### 🛠️ Conhecimentos
 - **Linguagens:**  ![python](https://www.readmecodegen.com/api/social-icon?name=python&size=24&reverseBackground=true&textAlignment=horizontal&textColor=%23ffffff) Python, <img src="https://www.readmecodegen.com/api/social-icon?name=c&size=24&reverseBackground=true&textAlignment=horizontal&textColor=%23ffffff" alt="c" /> C
-- **Banco de Dados:** SQL.
+- **Banco de Dados:** ![postgresql](https://www.readmecodegen.com/api/social-icon?name=postgresql&size=24&reverseBackground=true&textAlignment=horizontal&showText=true&textColor=%23ffffff).
 - **Sistemas Operacionais:** Windows e Linux (Ubuntu Server).
 - **Infraestrutura:** Fundamentos de Redes de Computadores e Administração de Servidores.
 - **Ferramentas:** Microsoft Excel e Word.
